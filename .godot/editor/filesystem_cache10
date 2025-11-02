@@ -1,0 +1,32 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1762088280
+globals.gd::GDScript::389150565662771946::1762087173::0::1::::<>Node<><>0<>0<><>::
+icon.svg::CompressedTexture2D::1780772486409747499::1762024958::1762088280::1::::<><><>0<>0<>b87e57a479d108c26d7b6db227171674<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://assets/::1762085350
+empty_heart.png::CompressedTexture2D::1938866090767414326::1762028676::1762088280::1::::<><><>0<>0<>0123275f8b59985582ce12ac9c1be93e<>res://.godot/imported/empty_heart.png-d5162c5e8e7a097759d4ac469ed443a5.ctex::
+heart.png::CompressedTexture2D::1635365321264195359::1762057233::1762088280::1::::<><><>0<>0<>05e2cdd3776e97c3df36fab383caee5e<>res://.godot/imported/heart.png-9a2fa56e49d8a002fed7c28ce07513e0.ctex::
+hearts.png::CompressedTexture2D::3657285224900579336::1762028676::1762088280::1::::<><><>0<>0<>407b066e9e0a77dc13c7a5433ae2ed6e<>res://.godot/imported/hearts.png-b0a07c24c8a78c20401c6231bdfa9287.ctex::
+john.png::CompressedTexture2D::1093512618264452462::1762024958::1762088280::1::::<><><>0<>0<>31e91d47ed401c51db4640dc3f4caaa5<>res://.godot/imported/john.png-7879667a10b9f2573bd6bca3bcadec5c.ctex::
+Johnball.png::CompressedTexture2D::7526290241056621274::1762085350::1762088280::1::::<><><>0<>0<>4cc85300072d373b6a6ce3c9f2b6ef17<>res://.godot/imported/Johnball.png-3d22a078d156cc4c5c1f5f8778f40c1c.ctex::
+knight.png::CompressedTexture2D::2886244977661539109::1762024958::1762088280::1::::<><><>0<>0<>06190ce8d3d3cec1da97c0f4160784bb<>res://.godot/imported/knight.png-b33800fb7ddfd7bcabc4517f1e9e68e8.ctex::
+New Piskel.png::CompressedTexture2D::5382985050274598648::1762024958::1762088280::1::::<><><>0<>0<>ed855718f6953427673a93059c003b77<>res://.godot/imported/New Piskel.png-ceb04bbfa6194e168ecb51cd670f4662.ctex::
+player.png::CompressedTexture2D::5814571710044471901::1762057233::1762088280::1::::<><><>0<>0<>82700cdaff7f45d750f1169523ef2970<>res://.godot/imported/player.png-be2216fcaabb5c62aa2466cd9a5726a8.ctex::
+sword.png::CompressedTexture2D::3030963783657244458::1762057233::1762088280::1::::<><><>0<>0<>9085fef73c214f38922afa629572a0c5<>res://.godot/imported/sword.png-95f2475a1c94b517c0dc8c8a23b270ed.ctex::
+Tilemap Dungeon original size.png::CompressedTexture2D::4700447932727936826::1762024958::1762088280::1::::<><><>0<>0<>2523154247ef4ec2b5f88a24c0bcc80a<>res://.godot/imported/Tilemap Dungeon original size.png-8c2fc5dea30d2cd4dfcea691453beb55.ctex::
+::res://scenes/::1762087173
+bullet.tscn::PackedScene::6019389768815609768::1762087173::0::1::::<><><>0<>0<><>::uid://dfh15vf0wacl3::::res://assets/Johnball.png<>uid://c2mt6cv05k7lt::::res://scripts/bullet.gd
+collision_shape_2d.gd::GDScript::6995161254366130398::1762064360::0::1::::<>CollisionShape2D<><>0<>0<><>::
+game.tscn::PackedScene::1843142026201453131::1762066592::0::1::::<><><>0<>0<><>::uid://wbvrm8idi6m2::::res://scenes/level_1.tscn<>uid://dnxkjuy306t0w::::res://scenes/level_3.tscn
+hearts.tscn::PackedScene::410173268234878842::1762057233::0::1::::<><><>0<>0<><>::uid://xkgh0p3ff01p::::res://assets/heart.png
+killzone.tscn::PackedScene::8147451787744177359::1762057233::0::1::::<><><>0<>0<><>::uid://c5bboaycwo0e4::::res://scripts/killzone.gd<>uid://b0dfdw4jsl5nw::::res://scripts/timer.gd
+knight.tscn::PackedScene::3202632278685588316::1762077461::0::1::::<><><>0<>0<><>::uid://bheebei260aef::::res://assets/knight.png<>uid://docxltyob81tj::::res://scenes/killzone.tscn
+level_1.tscn::PackedScene::1547525034761841759::1762078407::0::1::::<><><>0<>0<><>::uid://y1oo0fcrcndl::::res://scenes/player.tscn<>uid://b776xqpt7prc1::::res://assets/Tilemap Dungeon original size.png<>uid://ce2g8e1ktf524::::res://scripts/player.gd<>uid://blvm5d5k46tai::::res://scenes/knight.tscn<>uid://cyyydcvrfxovy::::res://scripts/knight.gd<>uid://f3xq13l0c211::::res://scenes/hearts.tscn<>uid://otppvcux1uc8::::res://scenes/sword.tscn<>uid://cr03p8m1113pk::::res://scenes/bullet.tscn
+player.tscn::PackedScene::1739082428853188421::1762064543::0::1::::<><><>0<>0<><>::uid://co3ve8n2gqkjd::::res://assets/player.png
+sword.tscn::PackedScene::1022805637080110709::1762083397::0::1::::<><><>0<>0<><>::uid://dotjy48uyr125::::res://scripts/sword.gd<>uid://bjghsbqe1323g::::res://assets/sword.png<>uid://docxltyob81tj::::res://scenes/killzone.tscn
+::res://scripts/::1762087544
+bullet.gd::GDScript::6693921799799407513::1762087173::0::1::::<>CharacterBody2D<><>0<>0<><>::
+killzone.gd::GDScript::6880656809584823961::1762077900::0::1::::<>Area2D<><>0<>0<><>::
+knight.gd::GDScript::6508381384272121602::1762087544::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.gd::GDScript::5109758425191698115::1762078675::0::1::::<>CharacterBody2D<><>0<>0<><>::
+sword.gd::GDScript::8181719926424687588::1762086908::0::1::::<>CharacterBody2D<><>0<>0<><>::
+timer.gd::GDScript::4147645050998108576::1762028676::0::1::::<>Timer<><>0<>0<><>::

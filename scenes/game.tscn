@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://1i3jrsus86qh"]
+
+[ext_resource type="PackedScene" uid="uid://wbvrm8idi6m2" path="res://scenes/level_1.tscn" id="1_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://dnxkjuy306t0w" path="res://scenes/level_3.tscn" id="2_lnu2h"]
+
+[node name="game" type="Node2D"]
+
+[node name="level_1" parent="." groups=["levels"] instance=ExtResource("1_yqjtg")]
+unique_name_in_owner = true
+position = Vector2(220, 461)
+
+[node name="level_3" parent="." groups=["levels"] instance=ExtResource("2_lnu2h")]
+unique_name_in_owner = true
+position = Vector2(1104, 497)

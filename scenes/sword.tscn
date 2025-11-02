@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3 uid="uid://otppvcux1uc8"]
+
+[ext_resource type="Script" uid="uid://dotjy48uyr125" path="res://scripts/sword.gd" id="1_s4ec8"]
+[ext_resource type="Texture2D" uid="uid://bjghsbqe1323g" path="res://assets/sword.png" id="1_ycbs3"]
+[ext_resource type="PackedScene" uid="uid://docxltyob81tj" path="res://scenes/killzone.tscn" id="2_n355p"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n355p"]
+atlas = ExtResource("1_ycbs3")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1yp6w"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n355p")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="sword" type="CharacterBody2D"]
+script = ExtResource("1_s4ec8")
+
+[node name="Killzone" parent="." instance=ExtResource("2_n355p")]
+collision_layer = 2
+collision_mask = 3
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Killzone"]
+polygon = PackedVector2Array(-3, 10, -6, 11, -6, 8, 0.22249985, -0.5009117, 1.2908716, -1.8791118, 2.9041128, -3.6205578, 6, -7, 7, -6, 4, 0, 3, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(-4.0000005, 0.9999995)
+rotation = -1.74882
+scale = Vector2(1.1124905, 1.1347902)
+sprite_frames = SubResource("SpriteFrames_1yp6w")
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+position = Vector2(3.003786, -1.9041643)
+target_position = Vector2(-12.2206135, 17.841545)
+
+[node name="Timer" type="Timer" parent="."]
+
+[connection signal="body_entered" from="Killzone" to="Killzone" method="_on_body_entered"]

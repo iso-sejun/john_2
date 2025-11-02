@@ -1,0 +1,66 @@
+[gd_scene load_steps=8 format=3 uid="uid://blvm5d5k46tai"]
+
+[ext_resource type="Texture2D" uid="uid://bheebei260aef" path="res://assets/knight.png" id="1_dp28g"]
+[ext_resource type="PackedScene" uid="uid://docxltyob81tj" path="res://scenes/killzone.tscn" id="2_3i0j8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3i0j8"]
+size = Vector2(20, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dp28g"]
+atlas = ExtResource("1_dp28g")
+region = Rect2(0, 0, 1200, 1200)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3i0j8"]
+atlas = ExtResource("1_dp28g")
+region = Rect2(0, 0, 1200, 1200)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qxgmm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dp28g")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3i0j8")
+}],
+"loop": true,
+"name": &"hit",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qxgmm"]
+size = Vector2(10, 13)
+
+[node name="Knight" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 3
+
+[node name="Killzone" parent="." instance=ExtResource("2_3i0j8")]
+position = Vector2(0, -1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone"]
+position = Vector2(-1, 2.5)
+scale = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_3i0j8")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-1.4000002, 1.3999999)
+scale = Vector2(0.010666667, 0.010666667)
+sprite_frames = SubResource("SpriteFrames_qxgmm")
+animation = &"hit"
+
+[node name="character collider" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 1.5)
+shape = SubResource("RectangleShape2D_qxgmm")
+
+[node name="DownCast" type="RayCast2D" parent="."]
+position = Vector2(-1.0297813, 1.5652695)
+target_position = Vector2(-0.016979218, 7.106365)
+
+[connection signal="area_entered" from="Killzone" to="Killzone" method="_on_area_entered"]
+[connection signal="body_entered" from="Killzone" to="Killzone" method="_on_body_entered"]

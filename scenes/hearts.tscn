@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://f3xq13l0c211"]
+
+[ext_resource type="Texture2D" uid="uid://xkgh0p3ff01p" path="res://assets/heart.png" id="1_ruow3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_14ev0"]
+atlas = ExtResource("1_ruow3")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hugpe"]
+atlas = ExtResource("1_ruow3")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hugpe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_14ev0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hugpe")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Hearts" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_hugpe")
